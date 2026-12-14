@@ -1,17 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Contacto</title>
+	<title>AnimeVerso | Contacto</title>
 	<link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/png" href="img/logo-anime.svg">
 </head>
 
 <body>
-	<header></header>
-	<main></main>
-	<footer></footer>
+
+	<header>
+		
+		<h1>
+			<a class="marca" href="index.html"><img src="img/logo-anime.png" alt="">AnimeVerso</a>
+		</h1>
+
+		<nav>
+			<a href="index.html">Inicio</a>
+			<a href="catalogo.html">Catálogo</a>
+			<a href="contacto.html">Contacto</a>
+		</nav>
+	</header>
+	<main>
+		<section class="introduccion">
+			<h2>Contacta con nosotros</h2>
+			<p>¿Tienes alguna sugerencia, pregunta o recomendación? Envíanos un mensaje.</p>
+		</section>
+		<section class="formulario">
+			<form action="#" method="post">
+				<label for="nombre">Nombre:</label>
+				<input type="text" id="nombre" name="nombre" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{2,40}" required>
+				<label for="email">Correo electrónico:</label>
+				<input type="email" id="email" name="email" required>
+				<label for="telefono">Teléfono:</label>
+				<input type="tel" id="telefono" name="telefono" pattern="[0-9+ ]{9,15}">
+				<label for="asunto">Asunto:</label>
+				<select id="asunto" name="asunto" required>
+					<option value="">Selecciona una opción</option>
+					<option value="sugerencia">Sugerencia</option>
+					<option value="consulta">Consulta</option>
+					<option value="error">Informar de un error</option>
+					<option value="otro">Otro</option>
+				</select>
+				<label for="mensaje">Mensaje:</label>
+				<textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+				<label class="condiciones">
+					<input type="checkbox" name="condiciones" required>
+					Acepto las condiciones.
+				</label>
+				<button type="submit">Enviar mensaje</button>
+			</form>
+		</section>
+	</main>
+	<footer>
+		<p>&copy; 2026 AnimeVerso. Todos los derechos reservados.</p>
+	</footer>
+
 </body>
 
 </html>
