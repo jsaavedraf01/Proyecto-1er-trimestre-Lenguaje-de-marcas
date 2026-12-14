@@ -1,7 +1,14 @@
+/*  =========================================
+	ESTILOS GENERALES
+	========================================= */
+
+/* Hace que el padding y el borde se incluyan
+   dentro del ancho y alto de los elementos. */
 * {
 	box-sizing: border-box;
 }
 
+/* Estilos principales de toda la página. */
 body {
 	margin: 0;
 	font-family: Arial, Helvetica, sans-serif;
@@ -9,41 +16,55 @@ body {
 	color: #ffffff;
 }
 
+/* Color general de los títulos. */
 h1,
 h2,
 h3 {
 	color: #ffffff;
 }
 
+/* Estilos de los párrafos. */
 p {
 	color: #b8b8c8;
 	line-height: 1.6;
 }
 
+/* Estilos generales de los enlaces. */
 a {
 	color: #b8a0ff;
 	text-decoration: none;
 }
 
+/* Cambia el color del enlace al pasar el ratón. */
 a:hover {
 	color: #ec4899;
 }
 
+/* Cambia el color mientras se pulsa el enlace. */
 a:active {
 	color: #ffffff;
 }
 
+
+/*  =========================================
+	CABECERA Y MENÚ DE NAVEGACIÓN
+	========================================= */
+
+/* Apariencia de la cabecera de la página. */
 header {
 	background-color: #1c1c2b;
 	padding: 20px 40px;
 	text-align: center;
 }
 
+/* Estilos del título principal de la cabecera. */
 header h1 {
 	color: #a78bfa;
 	margin-top: 0;
 }
 
+/* Estilos de los enlaces del menú.
+   inline-block permite colocarlos uno al lado del otro. */
 nav a {
 	display: inline-block;
 	margin: 5px 12px;
@@ -53,21 +74,30 @@ nav a {
 	transition: background-color 0.3s, color 0.3s;
 }
 
+/* Cambia el fondo del enlace al pasar el ratón. */
 nav a:hover {
 	background-color: #8b5cf6;
 	color: #ffffff;
 }
 
+/* Cambia el fondo mientras se pulsa el enlace. */
 nav a:active {
 	background-color: #ec4899;
 }
 
+
+/*  =========================================
+	CONTENIDO PRINCIPAL Y PIE DE PÁGINA
+	========================================= */
+
+/* Define el ancho y centra el contenido principal. */
 main {
 	width: 90%;
 	max-width: 1200px;
 	margin: 40px auto;
 }
 
+/* Apariencia del pie de página. */
 footer {
 	background-color: #1c1c2b;
 	text-align: center;
@@ -75,25 +105,40 @@ footer {
 	margin-top: 50px;
 }
 
+
+/*  =========================================
+	INTRODUCCIÓN DEL CATÁLOGO Y CONTACTO
+	========================================= */
+
+/* Centra el contenido de la introducción. */
 .introduccion {
 	text-align: center;
 	margin-bottom: 40px;
 }
 
+/* Estilos del título de la introducción. */
 .introduccion h2 {
 	color: #c4b5fd;
 	font-size: 30px;
 }
 
+/* Limita el ancho del texto y lo centra. */
 .introduccion p {
 	max-width: 700px;
 	margin: 0 auto;
 }
 
+
+/*  =========================================
+	CATÁLOGO DE ANIME
+	========================================= */
+
+/* Centra las tarjetas del catálogo. */
 .catalogo {
 	text-align: center;
 }
 
+/* Estilos generales de cada tarjeta del catálogo. */
 .catalogo .tarjeta {
 	display: inline-block;
 	width: 260px;
@@ -102,6 +147,7 @@ footer {
 	margin: 12px;
 }
 
+/* Ajusta las imágenes al tamaño de las tarjetas. */
 .catalogo .tarjeta img {
 	display: block;
 	width: 100%;
@@ -110,21 +156,25 @@ footer {
 	border-radius: 6px;
 }
 
+/* Estilos de los títulos de cada anime. */
 .catalogo .tarjeta h3 {
 	color: #c4b5fd;
 	font-size: 19px;
 	min-height: 45px;
 }
 
+/* Reduce el tamaño del texto descriptivo. */
 .catalogo .tarjeta p {
 	font-size: 14px;
 }
 
+/* Coloca los enlaces de cada tarjeta en línea. */
 .catalogo .tarjeta a {
 	display: inline-block;
 	margin: 5px 2px;
 }
 
+/* Apariencia de los enlaces que llevan a IMDb. */
 .catalogo .tarjeta .imdb {
 	color: #b8a0ff;
 	border: 1px solid #8b5cf6;
@@ -133,24 +183,34 @@ footer {
 	transition: background-color 0.3s, color 0.3s;
 }
 
+/* Cambia el fondo del enlace de IMDb al pasar el ratón. */
 .catalogo .tarjeta .imdb:hover {
 	background-color: #8b5cf6;
 	color: #ffffff;
 }
 
+/* Cambia el fondo del enlace de IMDb mientras se pulsa. */
 .catalogo .tarjeta .imdb:active {
 	background-color: #ec4899;
 	color: #ffffff;
 }
 
+/* Destaca visualmente los dos animes principales. */
 .catalogo .destacado {
 	border: 2px solid #8b5cf6;
 }
 
+/* Cambia el borde de los destacados al pasar el ratón. */
 .catalogo .destacado:hover {
 	border-color: #ec4899;
 }
 
+
+/*  =========================================
+	PORTADA DE LAS FICHAS DE ANIME
+	========================================= */
+
+/* Contenedor de la imagen y presentación del anime. */
 .ficha-portada {
 	text-align: center;
 	background-color: #1c1c2b;
@@ -159,6 +219,7 @@ footer {
 	border-radius: 12px;
 }
 
+/* Tamaño y apariencia de la imagen principal. */
 .ficha-portada img {
 	width: 250px;
 	height: 350px;
@@ -167,25 +228,35 @@ footer {
 	border: 2px solid #8b5cf6;
 }
 
+/* Estilos del título de la ficha. */
 .ficha-portada h2 {
 	color: #c4b5fd;
 	font-size: 30px;
 }
 
+/* Tamaño del texto de presentación. */
 .ficha-portada p {
 	font-size: 17px;
 }
 
+/* Separa las diferentes secciones del contenido. */
 main section {
 	margin-bottom: 40px;
 }
 
+/* Estilos de los títulos de las secciones. */
 main section h2 {
 	color: #c4b5fd;
 	border-bottom: 2px solid #8b5cf6;
 	padding-bottom: 10px;
 }
 
+
+/*  =========================================
+	TABLAS DE INFORMACIÓN
+	========================================= */
+
+/* Define el ancho y la apariencia general de las tablas. */
 table {
 	width: 100%;
 	border-collapse: collapse;
@@ -194,6 +265,7 @@ table {
 	overflow: hidden;
 }
 
+/* Espaciado y alineación de las celdas. */
 th,
 td {
 	padding: 15px;
@@ -201,30 +273,41 @@ td {
 	border-bottom: 1px solid #39334f;
 }
 
+/* Estilos de las celdas que contienen los encabezados. */
 th {
 	background-color: #302747;
 	color: #c4b5fd;
 	width: 30%;
 }
 
+/* Color del texto de las celdas normales. */
 td {
 	color: #b8b8c8;
 }
 
+/* Alterna el color de fondo de las filas pares. */
 tr:nth-child(even) {
 	background-color: #242436;
 }
 
+/* Cambia el fondo de la fila al pasar el ratón. */
 tr:hover {
 	background-color: #302747;
 }
 
+
+/*  =========================================
+	PERSONAJES PRINCIPALES
+	========================================= */
+
+/* Elimina las viñetas y centra la lista. */
 .personajes {
 	list-style: none;
 	padding: 0;
 	text-align: center;
 }
 
+/* Convierte cada personaje en una pequeña tarjeta. */
 .personajes li {
 	display: inline-block;
 	vertical-align: top;
@@ -238,11 +321,13 @@ tr:hover {
 	transition: transform 0.3s, border-color 0.3s;
 }
 
+/* Eleva ligeramente la tarjeta al pasar el ratón. */
 .personajes li:hover {
 	transform: translateY(-5px);
 	border-color: #8b5cf6;
 }
 
+/* Define el tamaño y la apariencia de las imágenes. */
 .personajes img {
 	display: block;
 	width: 100px;
@@ -252,6 +337,12 @@ tr:hover {
 	border-radius: 6px;
 }
 
+
+/*  =========================================
+	VÍDEOS
+	========================================= */
+
+/* Centra el vídeo y limita su tamaño. */
 video {
 	display: block;
 	width: 80%;
@@ -261,6 +352,12 @@ video {
 	border-radius: 8px;
 }
 
+
+/*  =========================================
+	FORMULARIO DE CONTACTO
+	========================================= */
+
+/* Contenedor exterior del formulario. */
 .formulario {
 	max-width: 650px;
 	margin: 0 auto;
@@ -270,10 +367,12 @@ video {
 	border-radius: 12px;
 }
 
+/* Alinea el contenido del formulario a la izquierda. */
 .formulario form {
 	text-align: left;
 }
 
+/* Estilos de las etiquetas de los campos. */
 .formulario label {
 	display: block;
 	margin-bottom: 8px;
@@ -282,6 +381,8 @@ video {
 	font-weight: bold;
 }
 
+/* Estilos de los campos de texto, correo, teléfono,
+   lista desplegable y área de mensaje. */
 .formulario input[type="text"],
 .formulario input[type="email"],
 .formulario input[type="tel"],
@@ -298,6 +399,7 @@ video {
 	font-size: 15px;
 }
 
+/* Resalta el campo que está seleccionado. */
 .formulario input:focus,
 .formulario select:focus,
 .formulario textarea:focus {
@@ -305,28 +407,33 @@ video {
 	border-color: #8b5cf6;
 }
 
+/* Borde verde para los campos que cumplen las condiciones. */
 .formulario input:valid,
 .formulario select:valid,
 .formulario textarea:valid {
 	border-color: #22c55e;
 }
 
+/* Borde rojo para los campos que no cumplen las condiciones. */
 .formulario input:invalid,
 .formulario select:invalid,
 .formulario textarea:invalid {
 	border-color: #ef4444;
 }
 
+/* Cambia el color de la casilla de aceptación. */
 .formulario input[type="checkbox"] {
 	accent-color: #8b5cf6;
 	margin-right: 8px;
 }
 
+/* Estilos de la etiqueta de aceptación de condiciones. */
 .formulario label:has(input[type="checkbox"]) {
 	display: block;
 	font-weight: normal;
 }
 
+/* Apariencia del botón de envío. */
 .formulario button {
 	display: block;
 	width: 100%;
@@ -341,35 +448,41 @@ video {
 	transition: background-color 0.3s, transform 0.3s;
 }
 
+/* Cambia el color y eleva el botón al pasar el ratón. */
 .formulario button:hover {
 	background-color: #ec4899;
 	transform: translateY(-3px);
 }
 
+/* Cambia el fondo mientras se pulsa el botón. */
 .formulario button:active {
 	background-color: #6d28d9;
 	transform: translateY(0);
 }
 
-.formulario input[type="checkbox"] {
-	accent-color: #8b5cf6;
-	margin-right: 8px;
-}
-
+/* Estilos específicos de la etiqueta de condiciones,
+   si el HTML utiliza class="condiciones". */
 .formulario .condiciones {
 	display: block;
 	font-weight: normal;
 }
 
+
+/*  =========================================
+	LOGO DE LA CABECERA
+	========================================= */
+
+/* Estilos del enlace que contiene el logo y el nombre. */
 .marca {
-    color: #a78bfa;
-    text-decoration: none;
+	color: #a78bfa;
+	text-decoration: none;
 }
 
+/* Ajusta el tamaño y la posición de la imagen del logo. */
 .marca img {
-    width: 45px;
-    height: 45px;
-    object-fit: contain;
-    vertical-align: middle;
-    margin-right: 10px;
+	width: 45px;
+	height: 45px;
+	object-fit: contain;
+	vertical-align: middle;
+	margin-right: 10px;
 }

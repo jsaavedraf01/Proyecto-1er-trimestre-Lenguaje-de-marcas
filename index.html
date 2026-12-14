@@ -1,41 +1,67 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
+	<!-- Configuración básica del documento -->
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Título que aparece en la pestaña del navegador -->
 	<title>AnimeVerso | Inicio</title>
+
+	<!-- Enlace a la hoja de estilos CSS -->
 	<link rel="stylesheet" href="style.css">
+
+	<!-- Icono que aparece en la pestaña del navegador (favicon) -->
 	<link rel="icon" type="image/png" href="img/logo-anime.svg">
 </head>
 
 <body>
+	<!-- Cabecera de la página: contiene el logo y el menú de navegación -->
 	<header>
-		
+
+		<!-- Logo y nombre de la web; al pulsarlos se vuelve al inicio -->
 		<h1>
-			<a class="marca" href="index.html"><img src="img/logo-anime.png" alt="">AnimeVerso</a>
+			<a class="marca" href="index.html">
+				<img src="img/logo-anime.png" alt="">AnimeVerso
+			</a>
 		</h1>
+
+		<!-- Menú de navegación para acceder a las distintas páginas -->
 		<nav>
 			<a href="index.html">Inicio</a>
 			<a href="catalogo.html">Catálogo</a>
 			<a href="contacto.html">Contacto</a>
 		</nav>
 	</header>
+
+	<!-- Contenido principal de la página -->
 	<main>
+
+		<!-- Sección de bienvenida con una breve presentación de AnimeVerso -->
 		<section class="portada">
 			<h2>Explora el universo del anime</h2>
 			<p>Bienvenido a AnimeVerso, un espacio dedicado al mundo del anime. Descubre nuevas historias, conoce
 				personajes inolvidables y explora diferentes universos.</p>
+
+			<!-- Enlace para acceder directamente al catálogo -->
 			<a class="boton" href="catalogo.html">Explorar catálogo</a>
 		</section>
+
+		<!-- Sección que presenta los animes destacados de la web -->
 		<section class="destacados">
 			<h2>Animes destacados</h2>
+
+			<!-- Primera tarjeta: One Piece -->
 			<article class="tarjeta">
 				<h3>One Piece</h3>
 				<p>Una aventura por los mares en busca del
 					legendario tesoro One Piece.</p>
 				<a class="boton" href="onepiece.html">Descubrir anime</a>
 			</article>
+
+			<!-- Segunda tarjeta: The Apothecary Diaries -->
 			<article class="tarjeta">
 				<h3>The Apothecary Diaries</h3>
 				<p>Una joven boticaria investiga misterios
@@ -46,6 +72,8 @@
 			</article>
 		</section>
 	</main>
+
+	<!-- Pie de página con información sobre los derechos de autor -->
 	<footer>
 		<p>&copy; 2026 AnimeVerso. Todos los derechos reservados.</p>
 	</footer>

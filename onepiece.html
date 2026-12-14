@@ -1,27 +1,46 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
+	<!-- Configuración básica del documento -->
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Título que aparece en la pestaña del navegador -->
 	<title>AnimeVerso | One Piece</title>
+
+	<!-- Enlace a la hoja de estilos CSS -->
 	<link rel="stylesheet" href="style.css">
-	<link rel="icon" type="image/png" href="img/logo-anime.svg">
+
+	<!-- Icono que aparece en la pestaña del navegador (favicon) -->
+	<link rel="icon" type="image/svg+xml" href="img/logo-anime.svg">
 </head>
 
 <body>
+
+	<!-- Cabecera de la página: contiene el logo y el menú de navegación -->
 	<header>
-		
+
+		<!-- Logo y nombre de la web; al pulsarlos se vuelve al inicio -->
 		<h1>
-			<a class="marca" href="index.html"><img src="img/logo-anime.png" alt="">AnimeVerso</a>
+			<a class="marca" href="index.html">
+				<img src="img/logo-anime.png" alt="">AnimeVerso
+			</a>
 		</h1>
+
+		<!-- Menú de navegación para acceder a las distintas páginas -->
 		<nav>
 			<a href="index.html">Inicio</a>
 			<a href="catalogo.html">Catálogo</a>
 			<a href="contacto.html">Contacto</a>
 		</nav>
 	</header>
+
+	<!-- Contenido principal de la ficha de One Piece -->
 	<main>
+
+		<!-- Presentación del anime con su imagen, título y descripción breve -->
 		<section class="ficha-portada">
 			<img src="img/one-piece.jpg" alt="One Piece">
 			<h2>One Piece</h2>
@@ -30,13 +49,19 @@
 				legendario tesoro One Piece.
 			</p>
 		</section>
+
+		<!-- Sección que presenta el argumento principal del anime -->
 		<section>
 			<h2>Sinopsis</h2>
 			<p>Monkey D. Luffy es un joven que sueña con convertirse en el Rey de los Piratas. Para conseguirlo,
 				emprende un viaje por el océano en busca del legendario tesoro conocido como One Piece.</p>
 		</section>
+
+		<!-- Sección con información general sobre la producción del anime -->
 		<section>
 			<h2>Información general</h2>
+
+			<!-- Tabla con datos como el autor, el estudio, los géneros y la emisión -->
 			<table>
 				<tr>
 					<th>Autor</th>
@@ -56,8 +81,12 @@
 				</tr>
 			</table>
 		</section>
+
+		<!-- Sección que muestra algunos de los personajes principales -->
 		<section>
 			<h2>Personajes principales</h2>
+
+			<!-- Lista de personajes con sus respectivas imágenes y nombres -->
 			<ul class="personajes">
 				<li><img src="img/luffy.jpg" alt="Monkey D. Luffy">Monkey D. Luffy</li>
 				<li><img src="img/zoro.jpg" alt="Roronoa Zoro">Roronoa Zoro</li>
@@ -66,19 +95,30 @@
 				<li><img src="img/sanji.jpg" alt="Sanji">Sanji</li>
 			</ul>
 		</section>
+
+		<!-- Sección que permite reproducir el tráiler del anime -->
 		<section>
 			<h2>Tráiler</h2>
+
+			<!-- Vídeo con controles de reproducción y pausa -->
 			<video controls aria-label="Tráiler de One Piece">
 				<source src="video/one-piece.mp4" type="video/mp4">
 				Tu navegador no admite la reproducción de vídeo.
 			</video>
 		</section>
+
+		<!-- Sección con un enlace a una fuente externa para ampliar información -->
 		<section>
 			<h2>Más información</h2>
-			<p><a href="https://one-piece.com/" target="_blank">Página oficial de One Piece</a></p>
+			<p>
+				<a href="https://one-piece.com/" target="_blank">
+					Página oficial de One Piece
+				</a>
+			</p>
 		</section>
 	</main>
 
+	<!-- Pie de página con información sobre los derechos de autor -->
 	<footer>
 		<p>&copy; 2026 AnimeVerso. Todos los derechos reservados.</p>
 	</footer>

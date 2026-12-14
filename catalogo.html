@@ -1,27 +1,46 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
+	<!-- Configuración básica del documento -->
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Título que aparece en la pestaña del navegador -->
 	<title>AnimeVerso | Catálogo</title>
+
+	<!-- Enlace a la hoja de estilos CSS -->
 	<link rel="stylesheet" href="style.css">
-	<link rel="icon" type="image/png" href="img/logo-anime.svg">
+
+	<!-- Icono que aparece en la pestaña del navegador (favicon) -->
+	<link rel="icon" type="image/svg+xml" href="img/logo-anime.svg">
 </head>
 
 <body>
+
+	<!-- Cabecera de la página: contiene el logo y el menú de navegación -->
 	<header>
-		
+
+		<!-- Logo y nombre de la web; al pulsarlos se vuelve al inicio -->
 		<h1>
-			<a class="marca" href="index.html"><img src="img/logo-anime.png" alt="">AnimeVerso</a>
+			<a class="marca" href="index.html">
+				<img src="img/logo-anime.png" alt="">AnimeVerso
+			</a>
 		</h1>
+
+		<!-- Menú de navegación para acceder a las distintas páginas -->
 		<nav>
 			<a href="index.html">Inicio</a>
 			<a href="catalogo.html">Catálogo</a>
 			<a href="contacto.html">Contacto</a>
 		</nav>
 	</header>
+
+	<!-- Contenido principal de la página -->
 	<main>
+
+		<!-- Introducción al catálogo de AnimeVerso -->
 		<section class="introduccion">
 			<h2>Catálogo de anime</h2>
 			<p>
@@ -29,7 +48,14 @@
 				historias de diferentes géneros y universos.
 			</p>
 		</section>
+
+		<!-- Sección que contiene todas las tarjetas de anime -->
 		<section class="catalogo">
+
+			<!-- ANIMES DESTACADOS -->
+
+			<!-- Primera tarjeta destacada: One Piece.
+			     Incluye un enlace a su página de detalles y otro a IMDb. -->
 			<article class="tarjeta destacado">
 				<img src="img/one-piece.jpg" alt="One Piece">
 				<h3>One Piece</h3>
@@ -37,6 +63,9 @@
 				<a class="boton" href="onepiece.html">Ver detalles</a>
 				<a class="imdb" href="https://www.imdb.com/title/tt0388629/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Segunda tarjeta destacada: The Apothecary Diaries.
+			     Incluye un enlace a su página de detalles y otro a IMDb. -->
 			<article class="tarjeta destacado">
 				<img src="img/apothecary-diaries.jpg" alt="The Apothecary Diaries">
 				<h3>The Apothecary Diaries</h3>
@@ -44,116 +73,160 @@
 				<a class="boton" href="theapothecarydiaries.html">Ver detalles</a>
 				<a class="imdb" href="https://www.imdb.com/title/tt26743760/">Ficha en IMDb</a>
 			</article>
+
+			<!-- RESTO DEL CATÁLOGO -->
+
+			<!-- Cada tarjeta contiene la imagen, el título,
+			     una breve descripción y un enlace a IMDb. -->
+
+			<!-- Attack on Titan -->
 			<article class="tarjeta">
 				<img src="img/attack-on-titan.jpg" alt="Attack on Titan">
 				<h3>Attack on Titan</h3>
 				<p>Acción y fantasía oscura.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt2560140/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Bleach -->
 			<article class="tarjeta">
 				<img src="img/bleach.jpg" alt="Bleach">
 				<h3>Bleach</h3>
 				<p>Acción y sobrenatural.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt0434665/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Call of the Night -->
 			<article class="tarjeta">
 				<img src="img/call-of-the-night.jpg" alt="Call of the Night">
 				<h3>Call of the Night</h3>
 				<p>Romance y sobrenatural.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt1751634/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Code Geass -->
 			<article class="tarjeta">
 				<img src="img/code-geass.jpg" alt="Code Geass">
 				<h3>Code Geass</h3>
 				<p>Ciencia ficción y suspense.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt0994314/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Death Note -->
 			<article class="tarjeta">
 				<img src="img/death-note.jpg" alt="Death Note">
 				<h3>Death Note</h3>
 				<p>Misterio y thriller psicológico.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt0877057/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Demon Slayer -->
 			<article class="tarjeta">
 				<img src="img/demon-slayer.jpg" alt="Demon Slayer">
 				<h3>Demon Slayer</h3>
 				<p>Acción y fantasía.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt9335498/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Dr. Stone -->
 			<article class="tarjeta">
 				<img src="img/dr-stone.jpg" alt="Dr. Stone">
 				<h3>Dr. Stone</h3>
 				<p>Ciencia ficción y aventura.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt9679542/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Dragon Ball -->
 			<article class="tarjeta">
 				<img src="img/dragon-ball.jpg" alt="Dragon Ball">
 				<h3>Dragon Ball</h3>
 				<p>Acción y artes marciales.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt0280249/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Fairy Tail -->
 			<article class="tarjeta">
 				<img src="img/fairy-tail.jpg" alt="Fairy Tail">
 				<h3>Fairy Tail</h3>
 				<p>Fantasía y aventura.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt1528406/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Frieren -->
 			<article class="tarjeta">
 				<img src="img/frieren.jpg" alt="Frieren">
 				<h3>Frieren</h3>
 				<p>Fantasía y aventura.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt22248376/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Fullmetal Alchemist -->
 			<article class="tarjeta">
 				<img src="img/fullmetal-alchemist.jpg" alt="Fullmetal Alchemist">
 				<h3>Fullmetal Alchemist</h3>
 				<p>Fantasía y aventura.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt0421357/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Hunter x Hunter -->
 			<article class="tarjeta">
 				<img src="img/hunter-x-hunter.jpg" alt="Hunter x Hunter">
 				<h3>Hunter x Hunter</h3>
 				<p>Aventura y acción.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt2098220/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Jujutsu Kaisen -->
 			<article class="tarjeta">
 				<img src="img/jujutsu-kaisen.jpg" alt="Jujutsu Kaisen">
 				<h3>Jujutsu Kaisen</h3>
 				<p>Acción y sobrenatural.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt12343534/">Ficha en IMDb</a>
 			</article>
+
+			<!-- My Hero Academia -->
 			<article class="tarjeta">
 				<img src="img/my-hero-academia.jpg" alt="My Hero Academia">
 				<h3>My Hero Academia</h3>
 				<p>Superhéroes y acción.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt5626028/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Naruto -->
 			<article class="tarjeta">
 				<img src="img/naruto.jpg" alt="Naruto">
 				<h3>Naruto</h3>
 				<p>Acción y aventura.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt0409591/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Sailor Moon -->
 			<article class="tarjeta">
 				<img src="img/sailor-moon.jpg" alt="Sailor Moon">
 				<h3>Sailor Moon</h3>
 				<p>Fantasía y romance.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt0103369/">Ficha en IMDb</a>
 			</article>
+
+			<!-- The Ancient Magus' Bride -->
 			<article class="tarjeta">
 				<img src="img/ancient-magus-bride.jpg" alt="The Ancient Magus' Bride">
 				<h3>The Ancient Magus' Bride</h3>
 				<p>Fantasía y romance.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt7326322/">Ficha en IMDb</a>
 			</article>
+
+			<!-- Vinland Saga -->
 			<article class="tarjeta">
 				<img src="img/vinland-saga.jpg" alt="Vinland Saga">
 				<h3>Vinland Saga</h3>
 				<p>Drama histórico y acción.</p>
 				<a class="imdb" href="https://www.imdb.com/title/tt10233448/">Ficha en IMDb</a>
 			</article>
+
 		</section>
 	</main>
+
+	<!-- Pie de página con información sobre los derechos de autor -->
 	<footer>
 		<p>&copy; 2026 AnimeVerso. Todos los derechos reservados.</p>
 	</footer>

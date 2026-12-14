@@ -1,26 +1,46 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
+	<!-- Configuración básica del documento -->
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Título que aparece en la pestaña del navegador -->
 	<title>AnimeVerso | The Apothecary Diaries</title>
+
+	<!-- Enlace a la hoja de estilos CSS -->
 	<link rel="stylesheet" href="style.css">
-	<link rel="icon" type="image/png" href="img/logo-anime.svg">
+
+	<!-- Icono que aparece en la pestaña del navegador (favicon) -->
+	<link rel="icon" type="image/svg+xml" href="img/logo-anime.svg">
 </head>
 
 <body>
+
+	<!-- Cabecera de la página: contiene el logo y el menú de navegación -->
 	<header>
+
+		<!-- Logo y nombre de la web; al pulsarlos se vuelve al inicio -->
 		<h1>
-			<a class="marca" href="index.html"><img src="img/logo-anime.png" alt="">AnimeVerso</a>
+			<a class="marca" href="index.html">
+				<img src="img/logo-anime.png" alt="">AnimeVerso
+			</a>
 		</h1>
+
+		<!-- Menú de navegación para acceder a las distintas páginas -->
 		<nav>
 			<a href="index.html">Inicio</a>
 			<a href="catalogo.html">Catálogo</a>
 			<a href="contacto.html">Contacto</a>
 		</nav>
 	</header>
+
+	<!-- Contenido principal de la ficha de The Apothecary Diaries -->
 	<main>
+
+		<!-- Presentación del anime con su imagen, título y descripción breve -->
 		<section class="ficha-portada">
 			<img src="img/apothecary-diaries.jpg" alt="The Apothecary Diaries">
 			<h2>The Apothecary Diaries</h2>
@@ -29,6 +49,8 @@
 				dentro del palacio imperial.
 			</p>
 		</section>
+
+		<!-- Sección que presenta el argumento principal del anime -->
 		<section>
 			<h2>Sinopsis</h2>
 			<p>
@@ -38,8 +60,13 @@
 				diferentes misterios que suceden en la corte.
 			</p>
 		</section>
+
+		<!-- Sección con información general sobre la producción del anime -->
 		<section>
 			<h2>Información general</h2>
+
+			<!-- Tabla con datos como la obra original, el estudio,
+			     los géneros y el periodo de emisión -->
 			<table>
 				<tr>
 					<th>Obra original</th>
@@ -59,8 +86,12 @@
 				</tr>
 			</table>
 		</section>
+
+		<!-- Sección que muestra algunos de los personajes principales -->
 		<section>
 			<h2>Personajes principales</h2>
+
+			<!-- Lista de personajes con sus respectivas imágenes y nombres -->
 			<ul class="personajes">
 				<li><img src="img/maomao.jpg" alt="Maomao">Maomao</li>
 				<li><img src="img/jinshi.jpg" alt="Jinshi">Jinshi</li>
@@ -70,17 +101,24 @@
 				<li><img src="img/lihaku.jpg" alt="Lihaku">Lihaku</li>
 			</ul>
 		</section>
+
+		<!-- Sección que permite reproducir el tráiler del anime -->
 		<section>
 			<h2>Tráiler</h2>
+
+			<!-- Vídeo con controles de reproducción y pausa -->
 			<video controls aria-label="Tráiler de The Apothecary Diaries">
 				<source src="video/apothecary-diaries.mp4" type="video/mp4">
 				Tu navegador no admite la reproducción de vídeo.
 			</video>
 		</section>
 	</main>
+
+	<!-- Pie de página con información sobre los derechos de autor -->
 	<footer>
 		<p>&copy; 2026 AnimeVerso. Todos los derechos reservados.</p>
 	</footer>
+
 </body>
 
 </html>

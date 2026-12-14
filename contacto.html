@@ -1,59 +1,99 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
+	<!-- Configuración básica del documento -->
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- Título que aparece en la pestaña del navegador -->
 	<title>AnimeVerso | Contacto</title>
+
+	<!-- Enlace a la hoja de estilos CSS -->
 	<link rel="stylesheet" href="style.css">
-	<link rel="icon" type="image/png" href="img/logo-anime.svg">
+
+	<!-- Icono que aparece en la pestaña del navegador (favicon) -->
+	<link rel="icon" type="image/svg+xml" href="img/logo-anime.svg">
 </head>
 
 <body>
 
+	<!-- Cabecera de la página: contiene el logo y el menú de navegación -->
 	<header>
-		
+
+		<!-- Logo y nombre de la web; al pulsarlos se vuelve al inicio -->
 		<h1>
-			<a class="marca" href="index.html"><img src="img/logo-anime.png" alt="">AnimeVerso</a>
+			<a class="marca" href="index.html">
+				<img src="img/logo-anime.png" alt="">AnimeVerso
+			</a>
 		</h1>
 
+		<!-- Menú de navegación para acceder a las distintas páginas -->
 		<nav>
 			<a href="index.html">Inicio</a>
 			<a href="catalogo.html">Catálogo</a>
 			<a href="contacto.html">Contacto</a>
 		</nav>
 	</header>
+
+	<!-- Contenido principal de la página -->
 	<main>
+
+		<!-- Introducción con el título y una breve explicación de la página -->
 		<section class="introduccion">
 			<h2>Contacta con nosotros</h2>
 			<p>¿Tienes alguna sugerencia, pregunta o recomendación? Envíanos un mensaje.</p>
 		</section>
+
+		<!-- Sección que contiene el formulario de contacto -->
 		<section class="formulario">
+
+			<!-- Formulario para recoger los datos del usuario -->
 			<form action="#" method="post">
+
+				<!-- Campo obligatorio para introducir el nombre.
+				     El patrón exige entre 2 y 40 letras o espacios. -->
 				<label for="nombre">Nombre:</label>
 				<input type="text" id="nombre" name="nombre" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{2,40}" required>
+
+				<!-- Campo obligatorio para introducir un correo electrónico válido -->
 				<label for="email">Correo electrónico:</label>
 				<input type="email" id="email" name="email" required>
+
+				<!-- Campo opcional para introducir el teléfono.
+				     El patrón permite números, espacios y el símbolo +. -->
 				<label for="telefono">Teléfono:</label>
 				<input type="tel" id="telefono" name="telefono" pattern="[0-9+ ]{9,15}">
+
+				<!-- Lista desplegable para seleccionar el motivo del contacto -->
 				<label for="asunto">Asunto:</label>
 				<select id="asunto" name="asunto" required>
+					<!-- Opción inicial sin valor para obligar a elegir una opción -->
 					<option value="">Selecciona una opción</option>
 					<option value="sugerencia">Sugerencia</option>
 					<option value="consulta">Consulta</option>
 					<option value="error">Informar de un error</option>
 					<option value="otro">Otro</option>
 				</select>
+
+				<!-- Área de texto obligatoria para escribir el mensaje -->
 				<label for="mensaje">Mensaje:</label>
 				<textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+				<!-- Casilla obligatoria para aceptar las condiciones -->
 				<label class="condiciones">
 					<input type="checkbox" name="condiciones" required>
 					Acepto las condiciones.
 				</label>
+
+				<!-- Botón para enviar el formulario -->
 				<button type="submit">Enviar mensaje</button>
 			</form>
 		</section>
 	</main>
+
+	<!-- Pie de página con información sobre los derechos de autor -->
 	<footer>
 		<p>&copy; 2026 AnimeVerso. Todos los derechos reservados.</p>
 	</footer>
